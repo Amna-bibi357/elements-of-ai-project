@@ -15,3 +15,6 @@ It learns which subjects the student finds difficult and gives extra reminders f
 Students and teachers.
 ## Summary
 An AI assistant that reads the school timetable and reminds students about homework and exams before the deadline. It gives extra reminders for difficult subjects.
+
+## Thank you
+Thank you for reading my project.
